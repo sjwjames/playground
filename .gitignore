@@ -1,0 +1,5 @@
+dataset/
+.venv
+*.pth
+*.index
+wandb/
